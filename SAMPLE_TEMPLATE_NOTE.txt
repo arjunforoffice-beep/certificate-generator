@@ -1,0 +1,2 @@
+Place your template PDF in the same folder or browse to it from the app.
+The app overlays text on the first page.
